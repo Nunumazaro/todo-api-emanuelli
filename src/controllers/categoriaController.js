@@ -48,9 +48,27 @@ async function deletar(req, res, next) {
   }
 }
 
+async function atualizar(req, res, next) {
+  try {
+    const erro = categoriaService.validarCategoria(req.body);
+    if (erro) {
+      return res.status(400).json({ erro });
+    }
+    const categoriaAtualizada = await categoriaService.atualizarCategoria(req.params.id, req.body);
+    if (!categoriaAtualizada) {
+      return res.status(404).json({ erro: "Categoria nao encontrada" });
+    }
+    res.status(200).json(categoriaAtualizada);
+  } catch (err) {
+    next(err);
+  }
+}
+
+
 module.exports = {
   listar,
   buscarPorId,
   criar,
-  deletar
+  deletar,
+  atualizar
 };
