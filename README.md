@@ -18,7 +18,9 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 | Método | Rota | O que faz | Status de sucesso |
 |---|---|---|:---:|
-| GET | /tarefas | _(preencher)_ | 200 |
+| GET | /tarefas |
+	Lista todas as tarefas cadastradas.
+| 200 |
 
 ## Diagrama de classes
 
@@ -56,6 +58,6 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** Aprendi a usa o git e dar os commits corretamente
+- **O que foi mais difícil:** eu senti que tive dificuldade em saber o q colocar para completar as partes em branco
+- **O que eu faria diferente:** Faria o sprint 2 mais organizado, pois não fiz na ordem e começou a dar errado 
